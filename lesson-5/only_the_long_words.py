@@ -5,7 +5,7 @@ words = ["tree", "elephant", "cat", "python", "go"]
 
 long_words = []
 
-for i in words:
-    if len(i) > 3:
-        long_words.append(i)
+for word in words:
+    if len(word) > 3:
+        long_words.append(word)
 print(long_words)
